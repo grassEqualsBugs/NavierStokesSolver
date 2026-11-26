@@ -170,9 +170,11 @@
         _currentPipeline = _smokePipeline;
     } else if ([chars isEqualToString:@"2"]) {
         _currentPipeline = _speedPipeline;
-    } else if ([chars isEqualToString:@"3"]) {
-        _currentPipeline = _divergencePipeline;
-    } else if ([chars isEqualToString:@"b"]) {
+    }
+    // else if ([chars isEqualToString:@"3"]) {
+    //     _currentPipeline = _divergencePipeline;
+    // }
+    else if ([chars isEqualToString:@"b"]) {
         _isSolidMode = !_isSolidMode;
     } else if ([chars isEqualToString:@"r"]) {
         [_sim reset:_commandQueue];

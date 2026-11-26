@@ -35,7 +35,7 @@ int main() {
         if (IsKeyPressed(KEY_SPACE)) paused = !paused;
         if (IsKeyPressed(KEY_ONE)) vis.visMode = GridVisMode::SMOKE;
         if (IsKeyPressed(KEY_TWO)) vis.visMode = GridVisMode::SPEED;
-        if (IsKeyPressed(KEY_THREE)) vis.visMode = GridVisMode::DIVERGENCE;
+        // if (IsKeyPressed(KEY_THREE)) vis.visMode = GridVisMode::DIVERGENCE;
 
         // Updating
         brush.update(camera);
